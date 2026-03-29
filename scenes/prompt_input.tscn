@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://bt7ou44obkbpv"]
+
+[ext_resource type="Script" uid="uid://ic6cki8hn4yd" path="res://utils/prompt_input.gd" id="1_aa4lu"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aa4lu"]
+bg_color = Color(0.67800283, 0.5396181, 0.33420858, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+
+[sub_resource type="DPITexture" id="DPITexture_aa4lu"]
+_source = "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\"><path fill=\"#fff\" fill-opacity=\".75\" d=\"m1 3 2-2 5 5 5-5 2 2-5 5 5 5-2 2-5-5-5 5-2-2 5-5z\"/></svg>
+"
+base_scale = 2.0
+
+[node name="PromptInput" type="CanvasLayer" unique_id=1863302891]
+script = ExtResource("1_aa4lu")
+
+[node name="Panel" type="Panel" parent="." unique_id=1693431571]
+anchors_preset = -1
+anchor_left = 0.1
+anchor_top = 0.84
+anchor_right = 0.9
+anchor_bottom = 0.85
+offset_top = -104.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_aa4lu")
+
+[node name="PromptEntry" type="LineEdit" parent="Panel" unique_id=55611639]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -739.5
+offset_top = -31.5
+offset_right = 739.5
+offset_bottom = 31.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.56, 0.56, 0.56, 0.72156864)
+theme_override_colors/font_placeholder_color = Color(0.88, 0.88, 0.88, 0.63529414)
+theme_override_colors/caret_color = Color(1, 1, 1, 1)
+theme_override_colors/selection_color = Color(0.5, 0.5, 0.5, 0.6745098)
+theme_override_constants/outline_size = 8
+theme_override_constants/caret_width = 2
+theme_override_font_sizes/font_size = 40
+theme_override_icons/clear = SubResource("DPITexture_aa4lu")
+placeholder_text = "..."
+clear_button_enabled = true

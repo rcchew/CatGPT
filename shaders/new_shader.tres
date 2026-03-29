@@ -1,0 +1,52 @@
+[gd_resource type="Shader" format=3 uid="uid://8n7yrbfxa5kl"]
+
+[resource]
+code = "shader_type spatial;
+render_mode blend_mix, depth_draw_opaque, depth_test_default, cull_back, diffuse_lambert, specular_schlick_ggx;
+
+global uniform vec3 player_pos;
+uniform float radius : hint_range(1.0, 100000.0) = 1.20000004768372;
+uniform float power : hint_range(0.0, 5000.0) = 1.0;
+
+
+
+void vertex() {
+	vec3 n_out12p0 = VERTEX;
+	mat4 n_out9p0 = MODEL_MATRIX;
+	mat4 n_out8p0 = MODEL_MATRIX;
+	vec3 n_out3p0 = VERTEX;
+	vec3 n_out5p0 = (n_out8p0 * vec4(n_out3p0, 1.0)).xyz;
+	vec3 n_out2p0 = player_pos;
+	vec3 n_out16p0 = n_out5p0 - n_out2p0;
+	vec3 n_in6p1 = vec3(1.00000, 0.00000, 1.00000);
+	vec3 n_out6p0 = n_out16p0 * n_in6p1;
+	vec3 n_out7p0 = normalize(n_out6p0);
+	vec3 n_out10p0 = (vec4(n_out7p0, 1.0) * n_out9p0).xyz;
+	vec2 n_out18p0 = UV;
+	float n_out19p0 = vec3(n_out18p0, 0.0).x;
+	float n_out19p1 = vec3(n_out18p0, 0.0).y;
+	float n_out19p2 = vec3(n_out18p0, 0.0).z;
+	float n_out20p0 = 1.0 - n_out19p1;
+	vec3 n_out21p0 = n_out10p0 * vec3(n_out20p0);
+	float n_out13p0 = radius;
+	float n_out15p0 = distance(n_out2p0, n_out5p0);
+	float n_in14p1 = 0.00000;
+	float n_out14p0 = smoothstep(n_out13p0, n_in14p1, n_out15p0);
+	vec3 n_out22p0 = n_out21p0 * vec3(n_out14p0);
+	float n_out23p0 = power;
+	vec3 n_out24p0 = n_out22p0 * vec3(n_out23p0);
+	vec3 n_out11p0 = n_out12p0 + n_out24p0;
+	VERTEX = n_out11p0;
+}
+
+void fragment() {
+// ColorConstant:2
+	vec4 n_out2p0 = vec4(0.000000, 0.640000, 0.117333, 1.000000);
+
+
+// Output:0
+	ALBEDO = vec3(n_out2p0.xyz);
+
+
+}
+"
