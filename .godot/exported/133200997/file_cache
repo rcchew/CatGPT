@@ -1,0 +1,13 @@
+res://assets/pier.tscn::5c576a772d93fc27c981f85094e00d1d::1774727512::res://.godot/exported/133200997/export-3b2de44b404c8140697b030861866db4-pier.scn
+res://resources/fishing_rod.tres::652bff3ec52856631c866c62c9dc202a::1774735344::res://.godot/exported/133200997/export-e361c1df274cfe3e41195a10653f461d-fishing_rod.res
+res://scenes/bobber.tscn::87a791855543946ee0a2a612cdaec646::1774778716::res://.godot/exported/133200997/export-501b3ed03dfae090fe0559997c05c1c9-bobber.scn
+res://scenes/itemslot.tscn::3d17c116601665c9b18b155b38f101c3::1774730772::res://.godot/exported/133200997/export-008b41653224fc62d519d82df00a0aa3-itemslot.scn
+res://scenes/item_slot.tscn::8861fd3b76414424798bed6fb948b07e::1774780037::res://.godot/exported/133200997/export-afb3971ec1383e1c88d6cc5d32542b78-item_slot.scn
+res://scenes/pause_menu.tscn::9ab6ac1f0df832ae2bd1f648bea5d478::1774729731::res://.godot/exported/133200997/export-ca2c2284eb591e72162d67219a0d2f87-pause_menu.scn
+res://scenes/prompt_input.tscn::c4543f61176e091ccdc3b0c9a917495e::1774729731::res://.godot/exported/133200997/export-c6fa3210b342b9941bc5e1490a7893f4-prompt_input.scn
+res://scenes/fishing_rod_viewmodel.tscn::00236b73e6c7d3b01e2c6ae236ba6a74::1774781965::res://.godot/exported/133200997/export-03cf2f18b001377f4c58f20b151ad3f0-fishing_rod_viewmodel.scn
+res://scenes/settings_menu.tscn::9f28a3a62749b654f07475766c6d30da::1774729731::res://.godot/exported/133200997/export-8b57c6bc760461035449d3426e587698-settings_menu.scn
+res://scenes/ui.tscn::ae61ce91042bbf071fc8c14759b70013::1774783171::res://.godot/exported/133200997/export-9211dc52ac9df169ba4fe77cbc1dc833-ui.scn
+res://scenes/world.tscn::cb70800ce3f8f3ab687fd73237ee6d8f::1774783159::res://.godot/exported/133200997/export-6b9c1b1fd6ae6f795188dfdc89e222b0-world.scn
+res://shaders/grass.tres::21f41ae17d9245f4fa84c3e4bec22480::1774735060::res://.godot/exported/133200997/export-a82aaacd74b59a219bd8e81bc2937dde-grass.res
+res://shaders/new_shader.tres::3e93c7ac925aaf24259a9c6b0f08cc76::1774735060::res://.godot/exported/133200997/export-734f02da94440be30754b8311b86cd4f-new_shader.res
